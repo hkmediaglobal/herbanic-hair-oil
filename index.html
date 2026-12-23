@@ -1,7 +1,4 @@
-<html>
-        <head><title>Downloaded HTML</title></head>
-        <body>
-            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -9,18 +6,18 @@
   <title>HERBANIC — 20+ Herbs Hair Nourishing Oil</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-black: #0f0f0f;
-      --bg-charcoal: #161616;
-      --bg-card: #1c1c1c;
+      --bg: #111111;
+      --surface: #1a1a1a;
+      --card: #202020;
       --gold: #c9a962;
       --gold-soft: #e2cfa1;
-      --gold-muted: #a38f60;
-      --text-main: #f4f1ea;
-      --text-muted: #a8a49c;
-      --border: rgba(201, 169, 98, 0.24);
+      --gold-muted: #9c885a;
+      --text: #f5f2eb;
+      --muted: #b0aca3;
+      --border: rgba(201, 169, 98, 0.25);
       --border-soft: rgba(255, 255, 255, 0.08);
       --wa: #1ea852;
       --wa-dark: #15803d;
@@ -31,69 +28,48 @@
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-black);
-      color: var(--text-main);
-      line-height: 1.55;
-      padding-bottom: 84px;
-      -webkit-font-smoothing: antialiased;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 74px;
     }
 
-    .container { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+    .container { width: 100%; max-width: 1020px; margin: 0 auto; padding: 0 18px; }
 
     /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(15, 15, 15, 0.96);
-      backdrop-filter: blur(10px);
+      background: rgba(17, 17, 17, 0.96);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border-soft);
     }
 
-    .nav-wrap {
+    .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 58px;
+      height: 56px;
       gap: 12px;
     }
 
-    .brand-link {
-      display: inline-flex;
-      align-items: center;
-      text-decoration: none;
-    }
-
-    .brand-logo {
-      display: block;
-      height: 36px;
-      width: auto;
-      max-width: 170px;
-      object-fit: contain;
-    }
-
-    .brand-fallback {
+    .brand {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 26px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
+      font-weight: 700;
+      letter-spacing: 0.04em;
       color: var(--gold);
-      line-height: 1;
+      text-decoration: none;
     }
 
     .nav-links {
       display: none;
-      gap: 24px;
+      gap: 22px;
       font-size: 13px;
-      font-weight: 500;
-      color: var(--text-muted);
+      color: var(--muted);
     }
-
-    .nav-links a {
-      color: inherit;
-      text-decoration: none;
-      transition: color 0.15s;
-    }
+    .nav-links a { color: inherit; text-decoration: none; }
     .nav-links a:hover { color: var(--gold-soft); }
 
     @media (min-width: 768px) {
@@ -106,52 +82,44 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      background: linear-gradient(135deg, #22c55e 0%, var(--wa) 55%, var(--wa-dark) 100%);
-      color: #ffffff;
+      background: linear-gradient(135deg, #22c55e, var(--wa) 55%, var(--wa-dark));
+      color: #fff;
       border: none;
-      border-radius: 12px;
+      border-radius: 10px;
       font-family: inherit;
       font-weight: 600;
       cursor: pointer;
       text-decoration: none;
-      transition: transform 0.15s ease, opacity 0.15s ease;
     }
-    .wa-btn:active { transform: scale(0.98); opacity: 0.92; }
-
-    .btn-sm { padding: 8px 15px; font-size: 12px; border-radius: 999px; }
-    .btn-lg { padding: 14px 26px; font-size: 14px; }
-    .btn-full { width: 100%; padding: 13px 18px; font-size: 13.5px; }
+    .btn-sm { padding: 8px 16px; font-size: 12px; border-radius: 999px; }
+    .btn-lg { padding: 13px 24px; font-size: 14px; }
+    .btn-full { width: 100%; padding: 12px 16px; font-size: 13.5px; }
 
     .ghost-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 13px 24px;
-      border-radius: 12px;
+      padding: 12px 22px;
+      border-radius: 10px;
       border: 1px solid var(--border);
-      background: rgba(201, 169, 98, 0.06);
+      background: rgba(201, 169, 98, 0.08);
       color: var(--gold-soft);
       font-size: 13.5px;
       font-weight: 500;
       text-decoration: none;
-      transition: background 0.15s ease;
     }
-    .ghost-btn:hover { background: rgba(201, 169, 98, 0.14); }
 
-    /* Hero - Tightened top spacing */
+    /* Hero - Compact so content fills laptop screen immediately */
     .hero {
-      background:
-        radial-gradient(circle at 50% 0%, rgba(201, 169, 98, 0.12), transparent 60%),
-        var(--bg-black);
+      background: radial-gradient(circle at 50% 0%, rgba(201, 169, 98, 0.14), transparent 65%), var(--surface);
       border-bottom: 1px solid var(--border-soft);
-      padding: 28px 0 38px;
+      padding: 28px 0 30px;
       text-align: center;
     }
 
     .pill {
       display: inline-block;
-      padding: 5px 14px;
+      padding: 4px 12px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: rgba(201, 169, 98, 0.08);
@@ -160,43 +128,30 @@
       font-weight: 600;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     .hero h1 {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(36px, 7vw, 58px);
-      font-weight: 600;
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 700;
       line-height: 1.08;
-      letter-spacing: 0.01em;
-      color: var(--text-main);
-      max-width: 720px;
-      margin: 0 auto;
+      color: var(--text);
     }
 
     .hero p {
-      max-width: 520px;
-      margin: 12px auto 0;
-      font-size: 14px;
-      color: var(--text-muted);
-      line-height: 1.6;
+      max-width: 540px;
+      margin: 8px auto 0;
+      font-size: 13.5px;
+      color: var(--muted);
     }
 
     .hero-actions {
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
+      justify-content: center;
       gap: 10px;
-      max-width: 340px;
-      margin: 22px auto 0;
-    }
-
-    @media (min-width: 640px) {
-      .hero { padding: 40px 0 48px; }
-      .hero-actions {
-        flex-direction: row;
-        justify-content: center;
-        max-width: none;
-      }
+      margin-top: 18px;
     }
 
     .hero-meta {
@@ -204,24 +159,21 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 8px;
-      margin-top: 22px;
+      margin-top: 16px;
       font-size: 11.5px;
-      font-weight: 500;
       color: var(--gold-soft);
     }
-
     .hero-meta span {
-      padding: 5px 12px;
+      padding: 4px 11px;
       border-radius: 999px;
+      background: var(--card);
       border: 1px solid var(--border-soft);
-      background: var(--bg-charcoal);
     }
 
     /* Sections */
-    .section { padding: 42px 0; }
-    .section-alt { background: var(--bg-charcoal); border-top: 1px solid var(--border-soft); border-bottom: 1px solid var(--border-soft); }
-    .section-head { text-align: center; margin-bottom: 24px; }
-
+    .section { padding: 32px 0; }
+    .section-alt { background: var(--surface); border-top: 1px solid var(--border-soft); border-bottom: 1px solid var(--border-soft); }
+    .section-head { text-align: center; margin-bottom: 20px; }
     .eyebrow {
       font-size: 10.5px;
       font-weight: 600;
@@ -229,163 +181,93 @@
       text-transform: uppercase;
       color: var(--gold);
     }
-
     .section-head h2 {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(28px, 4.5vw, 38px);
-      font-weight: 600;
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 700;
+      color: var(--text);
       margin-top: 2px;
-      line-height: 1.15;
-      color: var(--text-main);
-    }
-
-    .section-head p {
-      font-size: 13.5px;
-      color: var(--text-muted);
-      margin-top: 6px;
     }
 
     /* Grids */
-    .grid-4 { display: grid; gap: 12px; grid-template-columns: 1fr; }
-    .grid-3 { display: grid; gap: 12px; grid-template-columns: 1fr; }
-    .grid-2 { display: grid; gap: 16px; grid-template-columns: 1fr; }
-
+    .grid-2, .grid-3, .grid-4 { display: grid; gap: 14px; grid-template-columns: 1fr; }
     @media (min-width: 640px) {
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
       .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
     }
     @media (min-width: 900px) {
-      .grid-4 { grid-template-columns: repeat(4, 1fr); }
       .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid-4 { grid-template-columns: repeat(4, 1fr); }
     }
 
     .info-card {
-      background: var(--bg-card);
+      background: var(--card);
       border: 1px solid var(--border-soft);
-      border-radius: 16px;
-      padding: 18px;
+      border-radius: 14px;
+      padding: 16px;
     }
+    .step { font-size: 10.5px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; }
+    .info-card h3 { font-size: 14.5px; font-weight: 600; margin-top: 4px; }
+    .info-card p { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
 
-    .info-card .step {
-      font-size: 10.5px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      color: var(--gold);
-      text-transform: uppercase;
-    }
-
-    .info-card h3 { font-size: 15px; font-weight: 600; margin-top: 5px; color: var(--text-main); }
-    .info-card p { font-size: 12.5px; color: var(--text-muted); margin-top: 5px; }
-
-    /* Bundle Cards */
+    /* Bundles */
     .bundle-card {
       position: relative;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      background: var(--bg-card);
+      background: var(--card);
       border: 1px solid var(--border-soft);
-      border-radius: 18px;
-      padding: 22px;
+      border-radius: 16px;
+      padding: 20px;
     }
-
     .bundle-popular {
       border: 1.5px solid var(--gold);
-      box-shadow: 0 12px 30px rgba(201, 169, 98, 0.1);
+      background: #22201a;
     }
-
-    .badge-popular {
+    .badge {
       position: absolute;
-      top: -11px;
-      right: 18px;
+      top: -10px;
+      right: 16px;
       background: var(--gold);
-      color: #141414;
+      color: #111;
       font-size: 10px;
       font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 3px 11px;
+      padding: 3px 10px;
       border-radius: 999px;
-    }
-
-    .bundle-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
-    .bundle-tag {
-      font-size: 10.5px;
-      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--gold-muted);
     }
-
-    .bundle-card h3 {
-      font-size: 17px;
-      font-weight: 600;
-      color: var(--text-main);
-      margin-top: 2px;
-    }
-
-    .price-box {
-      text-align: right;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .price-current {
-      display: flex;
-      align-items: baseline;
-      justify-content: flex-end;
-      gap: 4px;
-      color: var(--gold-soft);
-    }
-
-    .price-currency { font-size: 10.5px; font-weight: 500; color: var(--gold-muted); }
-    .price-amount { font-size: 19px; font-weight: 600; }
-    .price-old { font-size: 11.5px; color: #706c64; text-decoration: line-through; }
-
-    .bundle-desc { font-size: 13px; color: var(--text-muted); margin-top: 10px; }
-
-    .bundle-list {
-      list-style: none;
-      margin: 12px 0 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 12.5px;
-      color: #d6d2c9;
-    }
-
-    .bundle-list li::before {
-      content: "✓";
-      color: var(--gold);
-      margin-right: 8px;
-      font-weight: 600;
-    }
+    .bundle-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+    .bundle-tag { font-size: 10.5px; font-weight: 600; color: var(--gold-muted); text-transform: uppercase; }
+    .bundle-card h3 { font-size: 16.5px; font-weight: 600; margin-top: 2px; }
+    .price-box { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .price-curr { font-size: 10.5px; color: var(--gold-muted); margin-right: 2px; }
+    .price-amt { font-size: 18px; font-weight: 600; color: var(--gold-soft); }
+    .price-old { display: block; font-size: 11px; color: #757169; text-decoration: line-through; }
+    .bundle-desc { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+    .bundle-list { list-style: none; margin: 10px 0 16px; font-size: 12.5px; color: #dad6ce; }
+    .bundle-list li { margin-bottom: 4px; }
+    .bundle-list li::before { content: "✓ "; color: var(--gold); font-weight: 700; }
 
     /* FAQ */
-    .faq-wrap { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .faq-wrap { max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; }
     details.faq-item {
-      background: var(--bg-card);
+      background: var(--card);
       border: 1px solid var(--border-soft);
-      border-radius: 14px;
-      padding: 14px 18px;
+      border-radius: 12px;
+      padding: 12px 16px;
     }
-    details.faq-item summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--text-main); }
-    details.faq-item p { margin-top: 8px; font-size: 12.5px; color: var(--text-muted); }
+    details summary { cursor: pointer; font-size: 13.5px; font-weight: 600; }
+    details p { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
 
     /* Footer */
     footer {
-      background: var(--bg-charcoal);
+      background: var(--surface);
       border-top: 1px solid var(--border-soft);
-      padding: 32px 0;
+      padding: 24px 0;
       text-align: center;
       font-size: 12px;
-      color: var(--text-muted);
+      color: var(--muted);
     }
 
     /* Sticky Mobile Bar */
@@ -394,15 +276,14 @@
       inset-x: 0;
       bottom: 0;
       z-index: 40;
-      background: rgba(15, 15, 15, 0.96);
+      background: rgba(17, 17, 17, 0.96);
       border-top: 1px solid var(--border);
-      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      padding: 10px 16px;
     }
-
     @media (min-width: 768px) { .sticky-bar { display: none; } }
 
     /* Modal */
-    .modal-backdrop {
+    .modal-bg {
       position: fixed;
       inset: 0;
       z-index: 60;
@@ -412,95 +293,61 @@
       background: rgba(0, 0, 0, 0.72);
       padding: 16px;
     }
-    .modal-backdrop.open { display: flex; }
-
+    .modal-bg.open { display: flex; }
     .modal-box {
       width: 100%;
-      max-width: 410px;
-      background: var(--bg-card);
+      max-width: 400px;
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
+      border-radius: 16px;
       overflow: hidden;
     }
-
     .modal-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 14px 18px;
-      background: var(--bg-black);
+      padding: 12px 16px;
+      background: var(--bg);
       border-bottom: 1px solid var(--border-soft);
     }
-
-    .modal-head h4 { font-size: 14px; font-weight: 600; color: var(--text-main); }
-    .modal-head p { font-size: 11px; color: var(--text-muted); }
-
-    .modal-close {
-      background: none;
-      border: none;
-      color: var(--text-muted);
-      font-size: 18px;
-      cursor: pointer;
-    }
-
-    .modal-body { padding: 16px 18px; }
+    .modal-head h4 { font-size: 14px; font-weight: 600; }
+    .modal-head p { font-size: 11px; color: var(--muted); }
+    .modal-close { background: none; border: none; color: var(--muted); font-size: 18px; cursor: pointer; }
+    .modal-body { padding: 14px 16px; }
     .wa-bubble {
       background: #143625;
       border: 1px solid rgba(34, 197, 94, 0.25);
-      border-radius: 14px;
-      padding: 12px 14px;
-      font-size: 13px;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 12.5px;
       color: #eef7f1;
       white-space: pre-wrap;
       font-family: inherit;
     }
-
-    .modal-actions {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      padding: 0 18px 18px;
-    }
-
-    .modal-secondary { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .modal-actions { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 8px; }
+    .modal-sec { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .btn-sec {
-      padding: 10px;
+      padding: 9px;
       border-radius: 10px;
       border: 1px solid var(--border-soft);
-      background: var(--bg-charcoal);
-      color: var(--text-main);
-      font-size: 12.5px;
-      font-weight: 500;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12px;
       cursor: pointer;
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="container nav-wrap">
-      <a href="#" class="brand-link" aria-label="HERBANIC">
-        <img
-          src="/logo.png"
-          alt="HERBANIC"
-          class="brand-logo"
-          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';"
-        />
-        <span class="brand-fallback" style="display:none;">herbanic</span>
-      </a>
-
+    <div class="container nav">
+      <a href="#" class="brand">herbanic</a>
       <nav class="nav-links">
+        <a href="#bundles">Bundles</a>
         <a href="#benefits">Benefits</a>
         <a href="#ritual">How to Use</a>
-        <a href="#bundles">Bundles</a>
         <a href="#faq">FAQ</a>
       </nav>
-
-      <button
-        type="button"
-        class="wa-btn btn-sm"
-        data-wa-title="Herbanic Hair Oil (Quick Order)"
-        data-wa-detail="150ml PKR 1,399 / 250ml PKR 2,099"
-      >
+      <button type="button" class="wa-btn btn-sm" data-wa-title="Herbanic Hair Oil" data-wa-detail="150ml PKR 1,399 / 250ml PKR 2,099">
         WhatsApp Order
       </button>
     </div>
@@ -510,22 +357,13 @@
     <div class="container">
       <span class="pill">100% Herbal Formula • Cash on Delivery</span>
       <h1>20+ Herbs Hair Nourishing Oil</h1>
-      <p>
-        Chemical-free herbal care designed for stronger roots, less hair fall, softer lengths, and natural shine.
-      </p>
-
+      <p>Chemical-free herbal care designed for stronger roots, less hair fall, softer lengths, and natural shine.</p>
       <div class="hero-actions">
-        <button
-          type="button"
-          class="wa-btn btn-lg"
-          data-wa-title="Complete Hair Care Ritual"
-          data-wa-detail="250ml + 150ml + Massager + Comb - PKR 3,299 (Free Delivery)"
-        >
+        <button type="button" class="wa-btn btn-lg" data-wa-title="Complete Hair Care Ritual" data-wa-detail="250ml + 150ml + Massager + Comb - PKR 3,299 (Free Delivery)">
           Order Now on WhatsApp
         </button>
-        <a href="#bundles" class="ghost-btn">View Bundles &amp; Prices</a>
+        <a href="#bundles" class="ghost-btn">View Bundles</a>
       </div>
-
       <div class="hero-meta">
         <span>150ml — PKR 1,399</span>
         <span>250ml — PKR 2,099</span>
@@ -534,7 +372,102 @@
     </div>
   </section>
 
-  <section id="benefits" class="section">
+  <section id="bundles" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Direct WhatsApp Checkout</span>
+        <h2>Choose Your Bottle or Bundle</h2>
+      </div>
+      <div class="grid-2">
+        <article class="bundle-card">
+          <div>
+            <div class="bundle-top">
+              <div>
+                <div class="bundle-tag">Trial Size</div>
+                <h3>Herbanic Hair Oil (150ml)</h3>
+              </div>
+              <div class="price-box">
+                <span class="price-curr">PKR</span><span class="price-amt">1,399</span>
+                <span class="price-old">PKR 1,699</span>
+              </div>
+            </div>
+            <p class="bundle-desc">Pehli baar lightweight herbal texture try karne ke liye.</p>
+            <ul class="bundle-list">
+              <li>1 × Herbanic Hair Oil (150ml)</li>
+              <li>Cash on Delivery available</li>
+            </ul>
+          </div>
+          <button type="button" class="wa-btn btn-full" data-wa-title="Herbanic Hair Oil (150ml)" data-wa-detail="1x 150ml - PKR 1,399">Order 150ml on WhatsApp</button>
+        </article>
+
+        <article class="bundle-card">
+          <div>
+            <div class="bundle-top">
+              <div>
+                <div class="bundle-tag">Standard Size</div>
+                <h3>Herbanic Hair Oil (250ml)</h3>
+              </div>
+              <div class="price-box">
+                <span class="price-curr">PKR</span><span class="price-amt">2,099</span>
+                <span class="price-old">PKR 2,499</span>
+              </div>
+            </div>
+            <p class="bundle-desc">Regular weekly oiling routine ke liye full-size bottle.</p>
+            <ul class="bundle-list">
+              <li>1 × Herbanic Hair Oil (250ml)</li>
+              <li>Cash on Delivery available</li>
+            </ul>
+          </div>
+          <button type="button" class="wa-btn btn-full" data-wa-title="Herbanic Hair Oil (250ml)" data-wa-detail="1x 250ml - PKR 2,099">Order 250ml on WhatsApp</button>
+        </article>
+
+        <article class="bundle-card bundle-popular">
+          <span class="badge">★ Most Popular</span>
+          <div>
+            <div class="bundle-top">
+              <div>
+                <div class="bundle-tag" style="color:var(--gold);">Save PKR 899 • Free Delivery</div>
+                <h3>Complete Hair Care Ritual</h3>
+              </div>
+              <div class="price-box">
+                <span class="price-curr">PKR</span><span class="price-amt">3,299</span>
+                <span class="price-old">PKR 4,198</span>
+              </div>
+            </div>
+            <p class="bundle-desc">Dono bottle sizes + scalp massager + wooden comb.</p>
+            <ul class="bundle-list">
+              <li>1 × 250ml + 1 × 150ml Herbanic Hair Oil</li>
+              <li>Silicone Scalp Massager + Wooden Comb (Free)</li>
+            </ul>
+          </div>
+          <button type="button" class="wa-btn btn-full" data-wa-title="Complete Hair Care Ritual" data-wa-detail="250ml + 150ml + Massager + Comb - PKR 3,299 (Free Delivery)">Order Complete Ritual</button>
+        </article>
+
+        <article class="bundle-card">
+          <div>
+            <div class="bundle-top">
+              <div>
+                <div class="bundle-tag">Save PKR 799 • Free Delivery</div>
+                <h3>Power Growth Duo (2 × 250ml)</h3>
+              </div>
+              <div class="price-box">
+                <span class="price-curr">PKR</span><span class="price-amt">3,899</span>
+                <span class="price-old">PKR 4,698</span>
+              </div>
+            </div>
+            <p class="bundle-desc">Long-term routine ya sharing ke liye 2 bottles + massager.</p>
+            <ul class="bundle-list">
+              <li>2 × Herbanic Hair Oil (250ml each)</li>
+              <li>Silicone Scalp Massager + Free Delivery</li>
+            </ul>
+          </div>
+          <button type="button" class="wa-btn btn-full" data-wa-title="Power Growth Duo (2x 250ml)" data-wa-detail="2x 250ml + Massager - PKR 3,899 (Free Delivery)">Order Power Duo</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="benefits" class="section section-alt">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Why Herbanic</span>
@@ -565,7 +498,7 @@
     </div>
   </section>
 
-  <section id="ritual" class="section section-alt">
+  <section id="ritual" class="section">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Simple Routine</span>
@@ -591,157 +524,17 @@
     </div>
   </section>
 
-  <section id="bundles" class="section">
+  <section id="faq" class="section" style="padding-top:0;">
     <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Direct WhatsApp Checkout</span>
-        <h2>Choose Your Bottle or Bundle</h2>
-        <p>Tap any option below to open WhatsApp with your pre-filled order details.</p>
-      </div>
-
-      <div class="grid-2">
-        <article class="bundle-card">
-          <div>
-            <div class="bundle-top">
-              <div>
-                <div class="bundle-tag">Trial Size</div>
-                <h3>Herbanic Hair Oil (150ml)</h3>
-              </div>
-              <div class="price-box">
-                <div class="price-current">
-                  <span class="price-currency">PKR</span>
-                  <span class="price-amount">1,399</span>
-                </div>
-                <span class="price-old">PKR 1,699</span>
-              </div>
-            </div>
-            <p class="bundle-desc">Ideal agar aap pehli baar Herbanic oil ka lightweight texture try karna chahti hain.</p>
-            <ul class="bundle-list">
-              <li>1 × Herbanic Hair Oil (150ml)</li>
-              <li>Cash on Delivery available</li>
-            </ul>
-          </div>
-          <button
-            type="button"
-            class="wa-btn btn-full"
-            data-wa-title="Herbanic Hair Oil (150ml)"
-            data-wa-detail="1x 150ml - PKR 1,399"
-          >
-            Order 150ml on WhatsApp
-          </button>
-        </article>
-
-        <article class="bundle-card">
-          <div>
-            <div class="bundle-top">
-              <div>
-                <div class="bundle-tag">Standard Size</div>
-                <h3>Herbanic Hair Oil (250ml)</h3>
-              </div>
-              <div class="price-box">
-                <div class="price-current">
-                  <span class="price-currency">PKR</span>
-                  <span class="price-amount">2,099</span>
-                </div>
-                <span class="price-old">PKR 2,499</span>
-              </div>
-            </div>
-            <p class="bundle-desc">Regular weekly oiling routine ke liye full-size bottle — better value per ml.</p>
-            <ul class="bundle-list">
-              <li>1 × Herbanic Hair Oil (250ml)</li>
-              <li>Cash on Delivery available</li>
-            </ul>
-          </div>
-          <button
-            type="button"
-            class="wa-btn btn-full"
-            data-wa-title="Herbanic Hair Oil (250ml)"
-            data-wa-detail="1x 250ml - PKR 2,099"
-          >
-            Order 250ml on WhatsApp
-          </button>
-        </article>
-
-        <article class="bundle-card bundle-popular">
-          <span class="badge-popular">★ Most Popular</span>
-          <div>
-            <div class="bundle-top">
-              <div>
-                <div class="bundle-tag" style="color: var(--gold);">Save PKR 899 • Free Delivery</div>
-                <h3>Complete Hair Care Ritual</h3>
-              </div>
-              <div class="price-box">
-                <div class="price-current">
-                  <span class="price-currency">PKR</span>
-                  <span class="price-amount">3,299</span>
-                </div>
-                <span class="price-old">PKR 4,198</span>
-              </div>
-            </div>
-            <p class="bundle-desc">Dono bottle sizes + scalp massager + wide-tooth wooden comb.</p>
-            <ul class="bundle-list">
-              <li>1 × 250ml + 1 × 150ml Herbanic Hair Oil</li>
-              <li>1 × Silicone Scalp Massager (Free)</li>
-              <li>1 × Wide-Tooth Wooden Comb (Free)</li>
-            </ul>
-          </div>
-          <button
-            type="button"
-            class="wa-btn btn-full"
-            data-wa-title="Complete Hair Care Ritual"
-            data-wa-detail="250ml + 150ml + Massager + Comb - PKR 3,299 (Free Delivery)"
-          >
-            Order Complete Ritual on WhatsApp
-          </button>
-        </article>
-
-        <article class="bundle-card">
-          <div>
-            <div class="bundle-top">
-              <div>
-                <div class="bundle-tag">Save PKR 799 • Free Delivery</div>
-                <h3>Power Growth Duo (2 × 250ml)</h3>
-              </div>
-              <div class="price-box">
-                <div class="price-current">
-                  <span class="price-currency">PKR</span>
-                  <span class="price-amount">3,899</span>
-                </div>
-                <span class="price-old">PKR 4,698</span>
-              </div>
-            </div>
-            <p class="bundle-desc">Long-term routine ya sharing ke liye 2 bottles + scalp massager.</p>
-            <ul class="bundle-list">
-              <li>2 × Herbanic Hair Oil (250ml each)</li>
-              <li>1 × Silicone Scalp Massager + Free Delivery</li>
-            </ul>
-          </div>
-          <button
-            type="button"
-            class="wa-btn btn-full"
-            data-wa-title="Power Growth Duo (2x 250ml)"
-            data-wa-detail="2x 250ml + Massager - PKR 3,899 (Free Delivery)"
-          >
-            Order Power Duo on WhatsApp
-          </button>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="section" style="padding-top: 0;">
-    <div class="container">
-      <div class="section-head">
-        <h2>Quick FAQs</h2>
-      </div>
+      <div class="section-head"><h2>Quick FAQs</h2></div>
       <div class="faq-wrap">
         <details class="faq-item">
           <summary>Order kaise confirm hota hai?</summary>
-          <p>Kisi bhi WhatsApp button par tap karein, pre-filled message khul jayega — bas apna Name, City aur Address bhej dein.</p>
+          <p>Kisi bhi WhatsApp button par tap karein — pre-filled message khul jayega, bas Name, City aur Address bhej dein.</p>
         </details>
         <details class="faq-item">
           <summary>Cash on Delivery available hai?</summary>
-          <p>Haan, poore Pakistan mein Cash on Delivery available hai; Complete Ritual aur Power Duo par delivery free hai.</p>
+          <p>Haan, poore Pakistan mein COD available hai; Complete Ritual aur Power Duo par delivery free hai.</p>
         </details>
       </div>
     </div>
@@ -749,51 +542,35 @@
 
   <footer>
     <div class="container">
-      <p class="brand-fallback" style="margin-bottom: 6px;">herbanic</p>
-      <p>WhatsApp Orders: <strong style="color: var(--gold-soft);">+92 314 8872098</strong></p>
-      <button
-        type="button"
-        class="wa-btn btn-sm"
-        style="margin-top: 12px;"
-        data-wa-title="Herbanic Support / Custom Order"
-        data-wa-detail="Direct WhatsApp Inquiry"
-      >
-        Chat on WhatsApp
-      </button>
-      <p style="margin-top: 16px; font-size: 11px; color: #706c64;">© 2026 HERBANIC • Natural Hair Care</p>
+      <p class="brand" style="display:inline-block; margin-bottom:4px;">herbanic</p>
+      <p>WhatsApp Orders: <strong style="color:var(--gold-soft);">+92 314 8872098</strong></p>
+      <p style="margin-top:8px; font-size:11px; color:#777;">© 2026 HERBANIC • Natural Hair Care</p>
     </div>
   </footer>
 
   <div class="sticky-bar">
-    <button
-      type="button"
-      class="wa-btn btn-full"
-      data-wa-title="Complete Hair Care Ritual"
-      data-wa-detail="250ml + 150ml + Massager + Comb - PKR 3,299 (Free Delivery)"
-    >
+    <button type="button" class="wa-btn btn-full" data-wa-title="Complete Hair Care Ritual" data-wa-detail="250ml + 150ml + Massager + Comb - PKR 3,299 (Free Delivery)">
       Order on WhatsApp • +92 314 8872098
     </button>
   </div>
 
-  <div id="waModal" class="modal-backdrop" role="dialog" aria-modal="true">
+  <div id="waModal" class="modal-bg">
     <div class="modal-box">
       <div class="modal-head">
         <div>
           <h4>Confirm WhatsApp Order</h4>
           <p>To: +92 314 8872098</p>
         </div>
-        <button id="closeWaModal" type="button" class="modal-close" aria-label="Close">✕</button>
+        <button id="closeWa" type="button" class="modal-close">✕</button>
       </div>
       <div class="modal-body">
-        <pre id="waMessageText" class="wa-bubble"></pre>
+        <pre id="waText" class="wa-bubble"></pre>
       </div>
       <div class="modal-actions">
-        <a id="waDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="wa-btn btn-full">
-          Open WhatsApp &amp; Send
-        </a>
-        <div class="modal-secondary">
-          <button id="copyWaText" type="button" class="btn-sec">Copy Message</button>
-          <button id="dismissWaModal" type="button" class="btn-sec">Close</button>
+        <a id="waLink" href="#" target="_blank" rel="noopener noreferrer" class="wa-btn btn-full">Open WhatsApp &amp; Send</a>
+        <div class="modal-sec">
+          <button id="copyWa" type="button" class="btn-sec">Copy Message</button>
+          <button id="dismissWa" type="button" class="btn-sec">Close</button>
         </div>
       </div>
     </div>
@@ -801,48 +578,36 @@
 
   <script>
     const WHATSAPP_NUMBER = "923148872098";
-    const waModal = document.getElementById("waModal");
-    const waMessageText = document.getElementById("waMessageText");
-    const waDirectLink = document.getElementById("waDirectLink");
-    const copyWaText = document.getElementById("copyWaText");
+    const modal = document.getElementById("waModal");
+    const waText = document.getElementById("waText");
+    const waLink = document.getElementById("waLink");
+    const copyWa = document.getElementById("copyWa");
 
     function openWa(title, detail) {
       const msg =
         `Assalam-o-Alaikum HERBANIC! 🌿\n` +
         `Mujhe yeh order karna hai:\n` +
         `• ${title} (${detail})\n\n` +
-        `Name:\n` +
-        `City:\n` +
-        `Address:`;
-      waMessageText.textContent = msg;
-      waDirectLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
-      copyWaText.textContent = "Copy Message";
-      waModal.classList.add("open");
+        `Name:\nCity:\nAddress:`;
+      waText.textContent = msg;
+      waLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+      copyWa.textContent = "Copy Message";
+      modal.classList.add("open");
     }
 
-    function closeWa() {
-      waModal.classList.remove("open");
-    }
+    const closeWa = () => modal.classList.remove("open");
 
     document.querySelectorAll("[data-wa-title]").forEach((el) => {
-      el.addEventListener("click", () => {
-        openWa(el.getAttribute("data-wa-title"), el.getAttribute("data-wa-detail"));
-      });
+      el.addEventListener("click", () => openWa(el.dataset.waTitle, el.dataset.waDetail));
     });
-
-    document.getElementById("closeWaModal").addEventListener("click", closeWa);
-    document.getElementById("dismissWaModal").addEventListener("click", closeWa);
-    waModal.addEventListener("click", (e) => {
-      if (e.target === waModal) closeWa();
-    });
-
-    copyWaText.addEventListener("click", () => {
-      navigator.clipboard?.writeText(waMessageText.textContent);
-      copyWaText.textContent = "Copied ✓";
-      setTimeout(() => (copyWaText.textContent = "Copy Message"), 1800);
+    document.getElementById("closeWa").addEventListener("click", closeWa);
+    document.getElementById("dismissWa").addEventListener("click", closeWa);
+    modal.addEventListener("click", (e) => { if (e.target === modal) closeWa(); });
+    copyWa.addEventListener("click", () => {
+      navigator.clipboard?.writeText(waText.textContent);
+      copyWa.textContent = "Copied ✓";
+      setTimeout(() => (copyWa.textContent = "Copy Message"), 1800);
     });
   </script>
 </body>
-</html></pre>
-        </body>
-    </html>
+</html>
